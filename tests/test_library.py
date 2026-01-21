@@ -45,3 +45,16 @@ class TestLibrarySprint2(unittest.TestCase):
         self.library.return_book("B1")
 
         self.assertEqual(self.library.books["B1"]["status"], "Available")
+class TestLibrarySprint3(unittest.TestCase):
+
+    def setUp(self):
+        self.library = Library()
+        self.library.add_book("B1", "AI", "Russell")
+
+    def test_report_contains_header(self):
+        report = self.library.generate_report()
+        self.assertIn("Book ID | Title | Author | Status", report)
+
+    def test_report_contains_book_entry(self):
+        report = self.library.generate_report()
+        self.assertIn("B1 | AI | Russell | Available", report)

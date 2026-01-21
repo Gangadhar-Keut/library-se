@@ -11,3 +11,9 @@ So that the library can store and manage book details correctly.
 As a librarian,  
 I want to borrow and return books,  
 So that I can manage the availability of books.
+
+## Sprint 3 – Library Report
+
+As a librarian,  
+I want to generate a library report,  
+So that I can view the status of all books.
